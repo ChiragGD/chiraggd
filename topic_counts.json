@@ -1,10 +1,10 @@
 {
   "username": "chiraggd",
-  "unique_problems_discovered": 74,
+  "unique_problems_discovered": 75,
   "topics": [
     {
       "topic": "Array",
-      "solved": 45
+      "solved": 46
     },
     {
       "topic": "Sliding Window",
@@ -28,11 +28,11 @@
     },
     {
       "topic": "Two Pointers",
-      "solved": 9
+      "solved": 10
     },
     {
       "topic": "Binary Search",
-      "solved": 8
+      "solved": 9
     },
     {
       "topic": "String",

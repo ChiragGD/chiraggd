@@ -631,6 +631,15 @@
         "Array",
         "Greedy"
       ]
+    },
+    "two-sum-ii-input-array-is-sorted": {
+      "title": "Two Sum II - Input Array Is Sorted",
+      "timestamp": "1796058997",
+      "topics": [
+        "Array",
+        "Two Pointers",
+        "Binary Search"
+      ]
     }
   }
 }
